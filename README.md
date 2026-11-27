@@ -1,2 +1,2 @@
 # oVRcooked
-Project for the MAGAAR module of the HIT VAP - Télécom SudParis
+Project for the MAGAAR module of the HTI VAP - Télécom SudParis
